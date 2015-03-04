@@ -31,5 +31,5 @@ All you should do is to decorate you properties with **ConfigProp** attribute, y
         }
     }
 
-You can use other sources instead of app.config too, [click here to see Config Sources]  (https://github.com/bashiransary/ConfigUtil/wiki/Config-Sources)    
-ConfigUtil supports most of common data types, to see list of supported data types [click here](https://github.com/bashiransary/ConfigUtil/wiki/Supported-Datatypes)
+ * You can use other sources instead of app.config too, [click here to see Config Sources]  (https://github.com/bashiransary/ConfigUtil/wiki/Config-Sources)    
+ * ConfigUtil supports most of common data types, to see list of supported data types [click here](https://github.com/bashiransary/ConfigUtil/wiki/Supported-Datatypes)
