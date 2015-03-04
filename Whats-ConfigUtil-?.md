@@ -2,18 +2,31 @@ If you want to load some **properties values** from **app.config** or any other 
 ConfigUtil can **convert property values form/to string** to load and store them in simple way.   
 All you should do is to decorate you properties with **ConfigProp** attribute, you can specify default value and custom title for properties too, then you should call **this.LoadConfiguration()** method in class constructor any method.
 
-    public class SplashScreen
+    public class ImageSlider
     {
         [ConfigProp]
-        public TimeSpan Delay { get; set; }
+        public string OverlayText { get; set; }
 
-        [ConfigProp("My Splash Screen")]//specificity the default value (in case of absence of this property value in app config "My Splash Screen" value will be assigned)
-        public string HeaderTitle { get; set; }
+        [ConfigProp(true)]//default value is true (in case of absence of this property value in app config true will be assigned)
+        public bool ShowOverlayText { get; set; }
 
-        [ConfigProp("ImagesCount",5)]//ImageCount is the key to load value from app.config and 5 is default value
-        public string NumberOfImages { get; set; }
-        
-        public SplashScreen(){
+        [ConfigProp(5)]
+        public int ImageCount { get; set; }
+
+        [ConfigProp("Red")]
+        public Color BgColor { get; set; }
+
+        [ConfigProp("10,10,10,10,10")]
+        public List<int> ImagesDelay { get; set; }
+
+        [ConfigProp]
+        public DateTime CreateDate { get; set; }
+
+        [ConfigProp(Name = "Delay")]//Delay is the key to load value from app.config
+        public TimeSpan TransitionDelay { get; set; }
+
+ 
+        public ImageSlider(){
            this.LoadConfiguration();//loads the configuration from app.config file (appSettings section)
         }
     }
