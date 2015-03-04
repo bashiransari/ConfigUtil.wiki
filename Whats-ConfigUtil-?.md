@@ -3,8 +3,9 @@ ConfigUtil can convert property values form/to string to load and store them in 
 All you should do is to decorate you properties with ConfigProp attribute, you can specify default value and custom title for properties too, then you should call this.LoadConfiguration() method in class constructor any method.
 
 
-'public class SplashScreen
- {
+    public class SplashScreen
+    {
+
         [ConfigProp]
         public TimeSpan Delay { get; set; }
 
@@ -17,6 +18,6 @@ All you should do is to decorate you properties with ConfigProp attribute, you c
         public SplashScreen(){
            this.LoadConfiguration();
         }
-' }
+    }
 
 
