@@ -1,5 +1,5 @@
 ConfigUtil uses IStringParser implementations to convert many types to/from string.
-Theere is 5 default StringParse implmentations
+Theere is 5 default StringParse implmentations. You can also create you own implementation of IStringParser and register your implementation in ConfigUtil too.
 
 * **ColorStringParser**
     * convert colors from/to string
@@ -30,3 +30,4 @@ Theere is 5 default StringParse implmentations
     * UInt16
     * UInt32
     * UInt64
+
