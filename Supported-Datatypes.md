@@ -3,7 +3,7 @@ Theere is 5 default StringParse implmentations. You can also create you own impl
 
 * **ColorStringParser**
     * convert colors from/to string, it can use 2 types of color:  
-     1) Color names :'red', 'green', 'blue', ...
+     1) Color names :'red', 'green', 'blue', ...  
      2) Color codes(RGB and ARGB): '#FF00CC00', '#00FFBB'
 
 
