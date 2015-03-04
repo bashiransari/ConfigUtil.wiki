@@ -12,7 +12,7 @@ Theere is 5 default StringParse implmentations. You can also create you own impl
 
 
 * **ListStringParser**
-    * convert generic lists from/to string, it uses "," as default separator in lists of course you can change it too.
+    * convert generic lists from/to string, it uses "," as default separator, you can change it too.
 
 
 * **ConvertibleStringParser**
