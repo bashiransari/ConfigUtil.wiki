@@ -31,3 +31,4 @@ All you should do is to decorate you properties with **ConfigProp** attribute, y
         }
     }
 
+You can use other sources instead of app.config too, [click here to see Config Sources](https://github.com/bashiransary/ConfigUtil/wiki/Config-Sources)
