@@ -25,6 +25,11 @@ here is EnumStringParser implementation as sample:
          #endregion
      }
 
-Then you should register your implementation to string parser list.  
+Then you should register your implementation to string parser list. If CanParseToType method of your class returns true for a type then your class will be chosen as parser for that type.
 
-        ConfigUtil.StringParser.RegisterParser(new MyCustomePrser());
+        ConfigUtil.StringParser.RegisterParser(new MyCustomePrser(), 0);// 0 is the index of your parser in the parsers list
+
+You can also clear all default parses too and then register you parser.
+  
+        ConfigUtil.StringParser.ClearParsers();
+
