@@ -34,11 +34,11 @@ All you should do is to decorate you properties with **ConfigProp** attribute, y
            this.LoadConfiguration();//loads the configuration from app.config file (appSettings section)
         }
      
-        public SaveConfig(){
+        public void SaveConfig(){
            this.LoadConfiguration();//Writes properties values to the app.config file (appSettings section)
         }
 
-        public SaveDefaultConfig(){
+        public void SaveDefaultConfig(){
            this.SaveDefaultConfiguration();//Writes properties default values to the app.config file (appSettings section)
         }
     }
