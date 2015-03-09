@@ -1,7 +1,7 @@
 If you want to load some **properties values** from **app.config** or any other sources like a **Json string** stored in DB or file ConfigUtil will do it for you in best way.  
 ConfigUtil can **convert property values form/to string** to load and store them in simple way.   
 
- ** Installation: **  
+ **Installation:**  
  Install-Package ConfigUtil
 
 All you should do is to decorate you properties with **ConfigProp** attribute, you can specify default value and custom title for properties too, then you should call **this.LoadConfiguration()** method in class constructor any method.
